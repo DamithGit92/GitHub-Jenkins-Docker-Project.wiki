@@ -37,7 +37,7 @@
 	systemctl enable docker
 	
 > Enable _All-traffic_ in _anywhere_
-<image>
+![](https://github.com/DamithGit92/GitHub-Jenkins-Docker-Project/blob/main/WiKi/inbound-rule.JPG)
 
 > Run Public IPv4 address on a browser with port 8080 
 
