@@ -37,9 +37,10 @@
 	systemctl enable docker
 	
 > Enable _All-traffic_ in _anywhere_
+
 ![](https://github.com/DamithGit92/GitHub-Jenkins-Docker-Project/blob/main/WiKi-attachments/inbound-rule.JPG)
 
-> Run Public IPv4 address on a browser with port 8080 
+- > Run Jenkins server Public IPv4 address on a browser with port 8080 
 
 **Create a pipeline and define the stages**
 
@@ -50,6 +51,8 @@
 > pushing images to docerHub
 
 > Docker container deployment
+
+- > Run web server Public IPv4 address on a browser with port 9000 
 
 ***
 
