@@ -1,4 +1,4 @@
-# 01. Pipeline - Project
+# Pipeline - Project
 *Welcome to the GitHub-Jenkins-Docker-Project wiki!*
 
 ***
