@@ -1,4 +1,5 @@
-## *Welcome to the GitHub-Jenkins-Docker-Project wiki!*
+# 01. Pipeline - Project
+*Welcome to the GitHub-Jenkins-Docker-Project wiki!*
 
 ***
 
@@ -37,7 +38,7 @@
 	
 > Enable _All-traffic_ in _anywhere_
 
-![](https://github.com/DamithGit92/GitHub-Jenkins-Docker-Project/blob/main/WiKi-attachments/inbound-rule.JPG)
+![](https://github.com/DamithGit92/GitHub-Jenkins-Docker-Project/blob/main/Pipeline/.Wiki/inbound-rule.JPG)
 
 - > Run Jenkins server Public IPv4 address on a browser with port 8080 
 
