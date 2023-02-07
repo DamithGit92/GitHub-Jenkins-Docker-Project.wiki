@@ -1,4 +1,4 @@
-# 01. GitHub Jenkins Docker Pipeline - Project
+# Freestyle - Project
 *Welcome to the GitHub-Jenkins-Docker-Project wiki!*
 
 ***
